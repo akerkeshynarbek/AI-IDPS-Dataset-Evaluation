@@ -8,7 +8,6 @@ This package contains the researcher's CICIDS2017 and UNSW-NB15 Colab notebooks.
 - `notebooks/UNSW_NB15_experiments_clean.ipynb` — UNSW-NB15 audit and final official-test experiments.
 - `requirements.txt` — broad dependencies only; not an exact environment lock.
 - `.gitignore` — excludes datasets, outputs, credentials and large files.
-- `DATA_AVAILABILITY.md` — conservative manuscript statement and release checklist.
 
 ## Obtain the datasets
 
