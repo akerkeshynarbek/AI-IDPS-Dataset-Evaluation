@@ -1,6 +1,6 @@
-# AI-Based Intrusion Detection: Reproducibility Package (DRAFT)
+# AI-Based Intrusion Detection: Reproducibility Package
 
-This package contains **sanitized, unexecuted copies** of the researcher's CICIDS2017 and UNSW-NB15 Colab notebooks. Original notebooks should be retained privately as archival records.
+This package contains the researcher's CICIDS2017 and UNSW-NB15 Colab notebooks.
 
 ## Contents
 
@@ -11,8 +11,6 @@ This package contains **sanitized, unexecuted copies** of the researcher's CICID
 - `DATA_AVAILABILITY.md` — conservative manuscript statement and release checklist.
 
 ## Obtain the datasets
-
-Download CICIDS2017 and UNSW-NB15 from their **official dataset providers**, following their usage conditions. Do not commit the original datasets into this repository.
 
 - CICIDS2017: put the original MachineLearningCVE CSV files in `data/CICIDS2017/MachineLearningCSV/` or edit `data_folder` in the first notebook cell.
 - UNSW-NB15: put `UNSW_NB15_training-set.csv` and `UNSW_NB15_testing-set.csv` in the notebook working directory, or change the read paths in its first loading cell.
@@ -26,11 +24,6 @@ The CICIDS2017 notebook saves intermediate files under `data_folder.parent/exper
 3. Adjust dataset paths and execute cells **in order**; some later experiments depend on files created by earlier cells.
 4. Record package versions, CPU/RAM, notebook runtime, data file hashes, and final confusion matrices.
 5. Compare produced metrics with the published article; investigate any mismatch.
-
-## Publication checklist
-
-- [ ] Check every code and Markdown cell for identifying information and private paths.
-- [ ] Verify no API tokens, credentials, embedded data, or private URLs remain.
 - [ ] Run both cleaned notebooks from a fresh environment with official datasets.
 - [ ] Export the UNSW-NB15 exact confusion matrix and final result tables.
 - [ ] Add environment versions and hardware details from the actual run.
