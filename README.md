@@ -15,17 +15,3 @@ This package contains the researcher's CICIDS2017 and UNSW-NB15 Colab notebooks.
 - UNSW-NB15: put `UNSW_NB15_training-set.csv` and `UNSW_NB15_testing-set.csv` in the notebook working directory, or change the read paths in its first loading cell.
 
 The CICIDS2017 notebook saves intermediate files under `data_folder.parent/experimentXX/`. The portable input path has **not been tested end-to-end**. The UNSW notebook expects the official CSV files in its working directory; upload them through the Colab Files panel or supply local files.
-
-## Reproduction guidance
-
-1. Create a Python environment and install `requirements.txt`.
-2. Download the exact input CSV releases.
-3. Adjust dataset paths and execute cells **in order**; some later experiments depend on files created by earlier cells.
-4. Record package versions, CPU/RAM, notebook runtime, data file hashes, and final confusion matrices.
-5. Compare produced metrics with the published article; investigate any mismatch.
-- [ ] Run both cleaned notebooks from a fresh environment with official datasets.
-- [ ] Export the UNSW-NB15 exact confusion matrix and final result tables.
-- [ ] Add environment versions and hardware details from the actual run.
-- [ ] Decide whether to license the code and choose a suitable license.
-- [ ] Confirm university/journal permissions and publication timing.
-- [ ] Create a public repository **only when ready**, then archive a versioned release on Zenodo if desired.
