@@ -2,8 +2,6 @@
 
 This package contains **sanitized, unexecuted copies** of the researcher's CICIDS2017 and UNSW-NB15 Colab notebooks. Original notebooks should be retained privately as archival records.
 
-**Status:** Draft for researcher review. The sanitized notebooks have **not** been executed end-to-end. This package does **not** contain datasets, trained models, final exported CSVs, or a verified environment lockfile. Do not describe it as a fully reproduced experiment or publish it before review.
-
 ## Contents
 
 - `notebooks/CICIDS2017_experiments_clean.ipynb` — CICIDS2017 audit and model experiments (72 code/markdown cells in source).
